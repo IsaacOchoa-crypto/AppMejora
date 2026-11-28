@@ -9,12 +9,18 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.devcore.mejorasjr",
       "adaptiveIcon": {
         "backgroundColor": "#0A3D62"
       }
     },
     "plugins": [
       "expo-secure-store"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3f1fb422-5d6c-47f0-87ac-1d4e9f468c1f"
+      }
+    }
   }
 }
