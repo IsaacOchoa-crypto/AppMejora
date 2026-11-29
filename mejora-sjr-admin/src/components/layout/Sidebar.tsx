@@ -38,9 +38,9 @@ export const Sidebar: React.FC = () => {
 
   const navItems = [
     { label: 'Dashboard Ejecutivo', href: '/dashboard', icon: LayoutDashboard },
-    { label: 'Personal Municipal', href: '/admin/personal', icon: Users, badge: 'US-009' },
-    { label: 'Incidencias', href: '/dashboard/incidencias', icon: AlertCircle, badge: 'US-026' },
-    { label: 'Catálogos', href: '/dashboard/catalogos', icon: Database, badge: 'US-027' },
+    { label: 'Personal Municipal', href: '/admin/personal', icon: Users },
+    { label: 'Incidencias', href: '/dashboard/incidencias', icon: AlertCircle },
+    { label: 'Catálogos', href: '/dashboard/catalogos', icon: Database },
     { label: 'Configuración', href: '/dashboard/configuracion', icon: Settings },
   ];
 
@@ -63,19 +63,8 @@ export const Sidebar: React.FC = () => {
         </div>
       </div>
 
-      {/* 2. Insignia de Seguridad RBAC */}
-      <div className="mx-4 my-4 p-3 rounded-xl bg-blue-950/40 border border-blue-800/40 text-xs">
-        <div className="flex items-center space-x-2 text-blue-300 font-semibold mb-1">
-          <ShieldCheck className="h-4 w-4 text-blue-400" />
-          <span>Acceso Protegido</span>
-        </div>
-        <p className="text-[11px] text-slate-400 leading-tight">
-          Middleware activo: Exclusivo para Roles 3 y 4.
-        </p>
-      </div>
-
-      {/* 3. Menú de Navegación */}
-      <nav className="flex-1 px-3 space-y-1 overflow-y-auto">
+      {/* 2. Menú de Navegación */}
+      <nav className="flex-1 px-3 pt-4 space-y-1 overflow-y-auto">
         <div className="px-3 py-2 text-[10px] font-bold uppercase tracking-wider text-slate-300">
           Módulos del Sistema
         </div>
@@ -97,15 +86,6 @@ export const Sidebar: React.FC = () => {
                 <Icon className={`h-4 w-4 ${isActive ? 'text-white' : 'text-slate-400'}`} />
                 <span>{item.label}</span>
               </div>
-              {item.badge && (
-                <span
-                  className={`text-[9px] px-1.5 py-0.5 rounded font-semibold ${
-                    isActive ? 'bg-blue-500 text-white' : 'bg-slate-800 text-slate-400'
-                  }`}
-                >
-                  {item.badge}
-                </span>
-              )}
             </Link>
           );
         })}

@@ -87,35 +87,9 @@ export const LoginView: React.FC<{
           </div>
         </div>
 
-        {/* Pilares Institucionales */}
-        <div className="relative z-10 my-8 space-y-4">
-          <div className="flex items-start space-x-3.5 bg-white/5 backdrop-blur-md p-3.5 rounded-xl border border-white/10">
-            <ShieldCheck className="h-5 w-5 text-blue-400 shrink-0 mt-0.5" />
-            <div>
-              <h2 className="text-sm font-semibold text-white">Control de Acceso por Roles (RBAC)</h2>
-              <p className="text-xs text-slate-300">
-                Acceso restringido a Administradores (IdRol: 3) y Superadmins (IdRol: 4).
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-start space-x-3.5 bg-white/5 backdrop-blur-md p-3.5 rounded-xl border border-white/10">
-            <FileText className="h-5 w-5 text-indigo-400 shrink-0 mt-0.5" />
-            <div>
-              <h2 className="text-sm font-semibold text-white">Canalización a Dependencias</h2>
-              <p className="text-xs text-slate-300">
-                Seguimiento en tiempo real para JAPAM (Agua) y Servicios Públicos Municipales.
-              </p>
-            </div>
-          </div>
-        </div>
-
         {/* Pie institucional */}
         <div className="relative z-10 pt-6 border-t border-slate-800 text-xs text-slate-400 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
           <span>H. Ayuntamiento de San Juan del Río 2024-2027</span>
-          <span className="text-[11px] bg-slate-800/80 px-2.5 py-1 rounded-md text-slate-300 border border-slate-700">
-            Sprint 1 • US-005
-          </span>
         </div>
       </div>
 
@@ -243,80 +217,6 @@ export const LoginView: React.FC<{
               )}
             </button>
           </form>
-
-          {/* ======================================================== */}
-          {/* BANEL DE PRUEBAS RÁPIDAS (Para evaluar el Middleware)   */}
-          {/* ======================================================== */}
-          <div className="pt-6 border-t border-slate-200">
-            <div className="flex items-center justify-between mb-3">
-              <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 flex items-center gap-1">
-                <HelpCircle className="h-3.5 w-3.5 text-blue-600" />
-                Cuentas Semilla para Pruebas (US-005)
-              </span>
-            </div>
-            
-            <p className="text-[11px] text-slate-500 mb-3">
-              Haz clic en cualquier cuenta para probar las reglas de bloqueo del Middleware:
-            </p>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              {/* Rol 1: Bloqueado */}
-              <button
-                type="button"
-                onClick={() => setQuickCredentials('ciudadano@test.com')}
-                className="text-left p-2.5 rounded-lg border border-red-200 bg-red-50/60 hover:bg-red-50 transition-colors text-xs"
-              >
-                <div className="flex items-center space-x-1.5 text-red-700 font-medium">
-                  <XCircle className="h-3.5 w-3.5 shrink-0" />
-                  <span>Ciudadano (Rol 1)</span>
-                </div>
-                <div className="text-[10px] text-slate-500 truncate">ciudadano@test.com</div>
-                <div className="text-[10px] text-red-600 font-semibold mt-0.5">Bloqueado en Web</div>
-              </button>
-
-              {/* Rol 2: Bloqueado */}
-              <button
-                type="button"
-                onClick={() => setQuickCredentials('trabajador@test.com')}
-                className="text-left p-2.5 rounded-lg border border-red-200 bg-red-50/60 hover:bg-red-50 transition-colors text-xs"
-              >
-                <div className="flex items-center space-x-1.5 text-red-700 font-medium">
-                  <XCircle className="h-3.5 w-3.5 shrink-0" />
-                  <span>Trabajador (Rol 2)</span>
-                </div>
-                <div className="text-[10px] text-slate-500 truncate">trabajador@test.com</div>
-                <div className="text-[10px] text-red-600 font-semibold mt-0.5">Bloqueado en Web</div>
-              </button>
-
-              {/* Rol 3: Permitido */}
-              <button
-                type="button"
-                onClick={() => setQuickCredentials('admin@test.com')}
-                className="text-left p-2.5 rounded-lg border border-emerald-200 bg-emerald-50/60 hover:bg-emerald-50 transition-colors text-xs"
-              >
-                <div className="flex items-center space-x-1.5 text-emerald-700 font-medium">
-                  <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
-                  <span>Admin Depto (Rol 3)</span>
-                </div>
-                <div className="text-[10px] text-slate-500 truncate">admin@test.com</div>
-                <div className="text-[10px] text-emerald-600 font-semibold mt-0.5">Acceso Permitido</div>
-              </button>
-
-              {/* Rol 4: Permitido */}
-              <button
-                type="button"
-                onClick={() => setQuickCredentials('superadmin@test.com')}
-                className="text-left p-2.5 rounded-lg border border-emerald-200 bg-emerald-50/60 hover:bg-emerald-50 transition-colors text-xs"
-              >
-                <div className="flex items-center space-x-1.5 text-emerald-700 font-medium">
-                  <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
-                  <span>Superadmin (Rol 4)</span>
-                </div>
-                <div className="text-[10px] text-slate-500 truncate">superadmin@test.com</div>
-                <div className="text-[10px] text-emerald-600 font-semibold mt-0.5">Acceso Permitido</div>
-              </button>
-            </div>
-          </div>
         </div>
       </div>
 
