@@ -62,8 +62,12 @@ export const LoginView: React.FC<{
         {/* Cabecera / Identidad Municipal */}
         <div className="relative z-10">
           <div className="flex items-center space-x-3 mb-8">
-            <div className="h-12 w-12 rounded-xl bg-blue-600 flex items-center justify-center shadow-lg shadow-blue-500/20 border border-blue-400/30">
-              <Building2 className="h-6 w-6 text-white" />
+            <div className="h-14 w-14 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-lg shadow-blue-500/20 border border-slate-200/80">
+              <img
+                src="/images/logo-mejora-sjr.png"
+                alt="Logo Mejora SJR"
+                className="h-full w-full object-contain"
+              />
             </div>
             <div>
               <span className="text-xl font-bold tracking-tight text-white block">MEJORA SJR</span>

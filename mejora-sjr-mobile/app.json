@@ -4,14 +4,21 @@
     "slug": "mejora-sjr-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./assets/images/logo-mejora-sjr.png",
     "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/logo-mejora-sjr.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "package": "com.devcore.mejorasjr",
       "adaptiveIcon": {
-        "backgroundColor": "#0A3D62"
+        "foregroundImage": "./assets/images/logo-mejora-sjr.png",
+        "backgroundColor": "#FFFFFF"
       }
     },
     "plugins": [

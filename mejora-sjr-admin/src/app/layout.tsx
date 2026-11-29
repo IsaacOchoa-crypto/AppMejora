@@ -4,6 +4,10 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Mejora SJR - Panel Administrativo',
   description: 'Sistema Integral de Gestión de Incidencias Urbanas - Municipio de San Juan del Río',
+  icons: {
+    icon: '/images/logo-mejora-sjr.png',
+    apple: '/images/logo-mejora-sjr.png',
+  },
 };
 
 export default function RootLayout({

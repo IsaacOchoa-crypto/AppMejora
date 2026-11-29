@@ -14,6 +14,7 @@ import React, { useState } from 'react';
 import {
   View,
   Text,
+  Image,
   ScrollView,
   TouchableOpacity,
   StyleSheet,
@@ -61,8 +62,12 @@ export const AuthView: React.FC = () => {
         >
           {/* Cabecera Institucional */}
           <View style={styles.header}>
-            <View style={styles.crestCircle}>
-              <Text style={styles.crestIcon}>🏛️</Text>
+            <View style={[styles.crestCircle, { backgroundColor: '#FFFFFF', padding: 8 }]}>
+              <Image
+                source={require('../../assets/images/logo-mejora-sjr.png')}
+                style={{ width: '100%', height: '100%' }}
+                resizeMode="contain"
+              />
             </View>
             <Text style={styles.title}>Mejora SJR Móvil</Text>
             <Text style={styles.subtitle}>

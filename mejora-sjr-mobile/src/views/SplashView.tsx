@@ -11,6 +11,7 @@ import React from 'react';
 import {
   View,
   Text,
+  Image,
   StyleSheet,
   ActivityIndicator,
 } from 'react-native';
@@ -24,8 +25,12 @@ export const SplashView: React.FC = () => {
     <View style={styles.container}>
       {/* Insignia / Escudo Municipal Simulado */}
       <View style={styles.emblemContainer}>
-        <View style={styles.crestCircle}>
-          <Text style={styles.crestIcon}>🏛️</Text>
+        <View style={[styles.crestCircle, { backgroundColor: '#FFFFFF', padding: 10 }]}>
+          <Image
+            source={require('../../assets/images/logo-mejora-sjr.png')}
+            style={{ width: '100%', height: '100%' }}
+            resizeMode="contain"
+          />
         </View>
         <Text style={styles.municipioHeader}>H. AYUNTAMIENTO DE</Text>
         <Text style={styles.municipioName}>SAN JUAN DEL RÍO</Text>

@@ -48,8 +48,12 @@ export const Sidebar: React.FC = () => {
     <aside className="fixed inset-y-0 left-0 w-64 bg-[#0b132b] border-r border-slate-800 text-slate-300 flex flex-col z-30 shadow-xl">
       {/* 1. Header con Identidad Municipal */}
       <div className="h-16 px-6 flex items-center space-x-3 border-b border-slate-800/80 bg-[#070d1e]">
-        <div className="h-9 w-9 rounded-lg bg-blue-600 flex items-center justify-center text-white shadow-md shadow-blue-500/20">
-          <Building2 className="h-5 w-5" />
+        <div className="h-10 w-10 rounded-xl bg-white p-1 flex items-center justify-center shadow-md shadow-blue-500/20">
+          <img
+            src="/images/logo-mejora-sjr.png"
+            alt="Logo Mejora SJR"
+            className="h-full w-full object-contain"
+          />
         </div>
         <div className="flex flex-col">
           <span className="text-sm font-bold text-white tracking-tight">Mejora SJR</span>
