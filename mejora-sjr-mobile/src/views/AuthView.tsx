@@ -204,9 +204,6 @@ export const AuthView: React.FC = () => {
               </Text>
             )}
           </View>
-
-          {/* Drawer de Pruebas Rápidas Multirrol */}
-          <QuickCredentialsDrawer onSelectAccount={setQuickEmail} />
         </ScrollView>
       </KeyboardAvoidingView>
 
